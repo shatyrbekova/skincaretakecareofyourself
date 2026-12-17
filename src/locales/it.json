@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "title": "Poro: skincare su misura",
+    "description": "Trova i prodotti giusti per la tua pelle, leggi recensioni vere e ricevi una routine consigliata."
+  },
+  "header": { "brand": "Poro", "language": "Lingua" },
+  "home": {
+    "title": "Prodotti skincare scelti per la tua pelle",
+    "subtitle": "Confronta recensioni di persone con la tua stessa pelle e scopri la routine più adatta a te.",
+    "features": {
+      "catalog": { "title": "Catalogo e filtri", "text": "Filtra per tipo di pelle, obiettivo e prezzo." },
+      "search": { "title": "Ricerca in più alfabeti", "text": "Cerca un prodotto o un ingrediente in caratteri latini o cirillici." },
+      "quiz": { "title": "Questionario sulla pelle", "text": "Rispondi a poche domande e ricevi una routine consigliata." },
+      "reviews": { "title": "Recensioni tradotte", "text": "Leggi le opinioni scritte in un'altra lingua con un tocco." }
+    }
+  }
+}

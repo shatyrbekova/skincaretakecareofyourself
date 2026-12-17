@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "title": "Poro: skincare made for you",
+    "description": "Find the right products for your skin, read real reviews and get a recommended routine."
+  },
+  "header": { "brand": "Poro", "language": "Language" },
+  "home": {
+    "title": "Skincare products chosen for your skin",
+    "subtitle": "Compare reviews from people with the same skin as yours and find the routine that suits you.",
+    "features": {
+      "catalog": { "title": "Catalog and filters", "text": "Filter by skin type, goal and price." },
+      "search": { "title": "Search in more than one alphabet", "text": "Look up a product or ingredient in Latin or Cyrillic letters." },
+      "quiz": { "title": "Skin quiz", "text": "Answer a few questions and get a recommended routine." },
+      "reviews": { "title": "Translated reviews", "text": "Read opinions written in another language with one tap." }
+    }
+  }
+}
